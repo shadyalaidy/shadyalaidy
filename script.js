@@ -255,7 +255,7 @@ const darkModeToggle = document.getElementById('darkModeToggle');
 const darkModeIcon = document.getElementById('darkModeIcon');
 
 // Check for saved theme preference or default to light mode
-const currentTheme = localStorage.getItem('theme') || 'light';
+const currentTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 if (currentTheme === 'dark') {
     htmlElement.setAttribute('data-theme', 'dark');
     darkModeIcon.classList.remove('fa-moon');
