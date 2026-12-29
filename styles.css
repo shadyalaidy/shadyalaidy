@@ -1247,3 +1247,27 @@ section {
         font-size: 0.875rem;
     }
 }
+
+/* Responsive & theme fixes */
+img { max-width: 100%; height: auto; }
+html { color-scheme: light; }
+html[data-theme="dark"] { color-scheme: dark; }
+body { transition: background-color .3s ease, color .3s ease; }
+.achievements-grid, .skills-container { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+@media (max-width: 768px) {
+    .nav-menu { background: var(--bg-white); max-height: calc(100dvh - 70px); overflow-y: auto; }
+    .hero-buttons { flex-wrap: wrap; justify-content: center; }
+    .hero-image .image-placeholder, .profile-image { max-width: min(320px, 85vw); margin-inline: auto; }
+    .timeline-content { box-sizing: border-box; }
+    .contact-content, .about-content { grid-template-columns: 1fr; }
+    .project-card, .contact-form, .contact-item { box-sizing: border-box; max-width: 100%; }
+    input, textarea, select { max-width: 100%; box-sizing: border-box; font-size: 16px; }
+}
+@media (max-width: 480px) {
+    .container { padding-inline: 1rem; }
+    .hero { padding-inline: 1rem; }
+    .btn { width: 100%; text-align: center; box-sizing: border-box; }
+    .skill-tag { font-size: .85rem; }
+    .timeline-content { width: calc(100% - 45px); margin-left: 45px !important; padding: 1rem; }
+    .timeline::before, .timeline-dot { left: 14px; }
+}
