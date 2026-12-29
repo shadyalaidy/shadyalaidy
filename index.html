@@ -3,6 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shady Ahmed Elsayed - Electrical Power and Machines Engineer. Power distribution, operation and maintenance, ETAP, DIALux and AutoCAD.">
+    <meta property="og:title" content="Shady Ahmed Elsayed - Electrical Power & Machines Engineer">
+    <meta property="og:description" content="Electrical Power and Machines Engineer - power distribution, operation and maintenance.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shadyalaidy.github.io/shadyalaidy/">
+    <meta property="og:image" content="https://shadyalaidy.github.io/shadyalaidy/images/mypicture.jfif">
+    <link rel="icon" href="images/mypicture.jfif">
     <title>Shady Ahmed Elsayed - Electrical Power & Machines Engineer</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -26,11 +33,11 @@
                 <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
                     <i class="fas fa-moon" id="darkModeIcon"></i>
                 </button>
-                <div class="hamburger" id="hamburger">
+                <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </div>
         </div>
     </nav>
@@ -72,14 +79,14 @@
                     <div class="education-images">
                         <div class="education-item">
                             <a href="https://www.linkedin.com/school/scholars-secondary-school/" id="school-link" target="_blank" rel="noopener noreferrer">
-                                <img src="images/school.jfif" alt="Scholars' Secondary School" class="education-image">
+                                <img loading="lazy" decoding="async" src="images/school.jfif" alt="Scholars' Secondary School" class="education-image">
                             </a>
                             <p class="education-label">Scholars' Secondary School</p>
                             <p class="education-score">Score: 97.7%</p>
                         </div>
                         <div class="education-item">
                             <a href="https://www.linkedin.com/school/ain-shams-university/" id="university-link" target="_blank" rel="noopener noreferrer">
-                                <img src="images/university.jfif" alt="Ain Shams University" class="education-image">
+                                <img loading="lazy" decoding="async" src="images/university.jfif" alt="Ain Shams University" class="education-image">
                             </a>
                             <p class="education-label">Ain Shams University<br>Faculty of Engineering</p>
                             <p class="education-score">GPA: 3</p>
@@ -393,24 +400,24 @@
                         </div>
                     </div>
                     <div class="social-links">
-                        <a href="https://www.linkedin.com/in/shadyalaidy/" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/shadyalaidy" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                        <a href="https://x.com/shadyalaidy" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.facebook.com/shadyalaidy/" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.linkedin.com/in/shadyalaidy/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                        <a href="https://github.com/shadyalaidy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                        <a href="https://x.com/shadyalaidy" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/shadyalaidy/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
                     </div>
                 </div>
                 <form class="contact-form" id="contactForm">
                     <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <label class="sr-only" for="name">Your Name</label><input type="text" id="name" name="name" placeholder="Your Name" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <label class="sr-only" for="email">Your Email</label><input type="email" id="email" name="email" placeholder="Your Email" required>
                     </div>
                     <div class="form-group">
-                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <label class="sr-only" for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Subject" required>
                     </div>
                     <div class="form-group">
-                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        <label class="sr-only" for="message">Your Message</label><textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary">Send Message</button>
                 </form>
@@ -421,7 +428,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 <span class="footer-name">Shady Ahmed</span> Elsayed. All rights reserved.</p>
+            <p>&copy; <span id="year">2026</span> <span class="footer-name">Shady Ahmed</span> Elsayed. All rights reserved.</p>
             <p>Designed with <i class="fas fa-heart"></i> for excellence in electrical engineering</p>
         </div>
     </footer>
